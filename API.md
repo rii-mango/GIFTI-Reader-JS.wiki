@@ -1,6 +1,6 @@
 <a name="gifti"></a>
 ## gifti : <code>Object</code>
-GIFTI
+gifti
 
 **Kind**: global variable  
 
@@ -11,7 +11,7 @@ GIFTI
         * [.isTriangles()](#gifti.DataArray+isTriangles) ⇒ <code>boolean</code>
         * [.isNormals()](#gifti.DataArray+isNormals) ⇒ <code>boolean</code>
         * [.getDimensions()](#gifti.DataArray+getDimensions) ⇒ <code>number</code>
-        * [.getNumElements(dimIndex)](#gifti.DataArray+getNumElements) ⇒ <code>Number</code>
+        * [.getNumElements(dimIndex)](#gifti.DataArray+getNumElements) ⇒ <code>number</code>
         * [.isScalar()](#gifti.DataArray+isScalar) ⇒ <code>boolean</code>
         * [.isTriple()](#gifti.DataArray+isTriple) ⇒ <code>boolean</code>
         * [.isQuad()](#gifti.DataArray+isQuad) ⇒ <code>boolean</code>
@@ -53,7 +53,7 @@ GIFTI
     * [.isTriangles()](#gifti.DataArray+isTriangles) ⇒ <code>boolean</code>
     * [.isNormals()](#gifti.DataArray+isNormals) ⇒ <code>boolean</code>
     * [.getDimensions()](#gifti.DataArray+getDimensions) ⇒ <code>number</code>
-    * [.getNumElements(dimIndex)](#gifti.DataArray+getNumElements) ⇒ <code>Number</code>
+    * [.getNumElements(dimIndex)](#gifti.DataArray+getNumElements) ⇒ <code>number</code>
     * [.isScalar()](#gifti.DataArray+isScalar) ⇒ <code>boolean</code>
     * [.isTriple()](#gifti.DataArray+isTriple) ⇒ <code>boolean</code>
     * [.isQuad()](#gifti.DataArray+isQuad) ⇒ <code>boolean</code>
@@ -91,14 +91,14 @@ Returns the number of dimensions of this data array.
 
 **Kind**: instance method of <code>[DataArray](#gifti.DataArray)</code>  
 <a name="gifti.DataArray+getNumElements"></a>
-#### dataArray.getNumElements(dimIndex) ⇒ <code>Number</code>
+#### dataArray.getNumElements(dimIndex) ⇒ <code>number</code>
 Returns the number of elements in the specified dimension.
 
 **Kind**: instance method of <code>[DataArray](#gifti.DataArray)</code>  
 
 | Param | Type |
 | --- | --- |
-| dimIndex | <code>Number</code> | 
+| dimIndex | <code>number</code> | 
 
 <a name="gifti.DataArray+isScalar"></a>
 #### dataArray.isScalar() ⇒ <code>boolean</code>

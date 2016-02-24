@@ -22,7 +22,7 @@ gifti
         * [.isFloat32()](#gifti.DataArray+isFloat32) ⇒ <code>boolean</code>
         * [.isInt32()](#gifti.DataArray+isInt32) ⇒ <code>boolean</code>
         * [.isUnsignedInt8()](#gifti.DataArray+isUnsignedInt8) ⇒ <code>boolean</code>
-        * [.getData()](#gifti.DataArray+getData) ⇒ <code>Float32Array</code> &#124; <code>Uint8Array</code> &#124; <code>Int32Array</code>
+        * [.getData([glSafe])](#gifti.DataArray+getData) ⇒ <code>Float32Array</code> &#124; <code>Uint8Array</code> &#124; <code>Uint16Array</code> &#124; <code>Int32Array</code>
     * [.GIFTI](#gifti.GIFTI) : <code>function</code>
         * [new gifti.GIFTI()](#new_gifti.GIFTI_new)
         * [.getPointsDataArray()](#gifti.GIFTI+getPointsDataArray) ⇒ <code>[DataArray](#gifti.DataArray)</code>
@@ -64,7 +64,7 @@ gifti
     * [.isFloat32()](#gifti.DataArray+isFloat32) ⇒ <code>boolean</code>
     * [.isInt32()](#gifti.DataArray+isInt32) ⇒ <code>boolean</code>
     * [.isUnsignedInt8()](#gifti.DataArray+isUnsignedInt8) ⇒ <code>boolean</code>
-    * [.getData()](#gifti.DataArray+getData) ⇒ <code>Float32Array</code> &#124; <code>Uint8Array</code> &#124; <code>Int32Array</code>
+    * [.getData([glSafe])](#gifti.DataArray+getData) ⇒ <code>Float32Array</code> &#124; <code>Uint8Array</code> &#124; <code>Uint16Array</code> &#124; <code>Int32Array</code>
 
 <a name="new_gifti.DataArray_new"></a>
 #### new gifti.DataArray()
@@ -151,10 +151,15 @@ Returns true if the datatype is 8-bit unsigned integer.
 
 **Kind**: instance method of <code>[DataArray](#gifti.DataArray)</code>  
 <a name="gifti.DataArray+getData"></a>
-#### dataArray.getData() ⇒ <code>Float32Array</code> &#124; <code>Uint8Array</code> &#124; <code>Int32Array</code>
-Returns the data as a typed array (either Float32Array, Uint8Array or Int32Array)
+#### dataArray.getData([glSafe]) ⇒ <code>Float32Array</code> &#124; <code>Uint8Array</code> &#124; <code>Uint16Array</code> &#124; <code>Int32Array</code>
+Returns the data as a typed array (either Float32Array, Uint8Array, Uint16Array or Int32Array)
 
 **Kind**: instance method of <code>[DataArray](#gifti.DataArray)</code>  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [glSafe] | <code>boolean</code> | true to convert Int32Array to Uint16Array |
+
 <a name="gifti.GIFTI"></a>
 ### gifti.GIFTI : <code>function</code>
 **Kind**: static class of <code>[gifti](#gifti)</code>  
